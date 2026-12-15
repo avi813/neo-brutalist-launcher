@@ -434,7 +434,7 @@ fun AppDrawerOverlay(
                     }
 
                     // Animated inverted Letter-Preview Block during A-Z rail scrubbing
-                    AnimatedVisibility(
+                    androidx.compose.animation.AnimatedVisibility(
                         visible = scrubbedLetter != null,
                         enter = fadeIn(tween(motion.microMs)),
                         exit = fadeOut(tween(motion.microMs)),
